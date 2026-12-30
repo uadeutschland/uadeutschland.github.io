@@ -1,8 +1,8 @@
-- name: "Hybrid meeting Deutsch / English, offline / online."
-  time: "17:00 - 18:00 Uhr"
+- name: "Bilingual online meeting Deutsch/English."
+  time: "17:00 bis 18:00 Uhr"
   day_of_week: "Dienstag"
   location:
-    text: Im HeileHaus, Waldemarstraße 36, 10999 Berlin (HH links  3.OG) und auf
+    #text:  auf
     video: zoom
     link: https://us02web.zoom.us/j/82726537856?pwd=T0dpZ1VHWUgzTU45ZDh0SElldVJaQT09
     note: "id: 827 2653 7856, kenncode: 015568"
@@ -21,7 +21,7 @@
 #     text: "Bettfedernfabrik 1, Raum 5, Hannover"
 
 - name: "Zoom Meeting der Underearners Anonymous"
-  time: "19:30 - 20:30 Uhr"
+  time: "19:30 bis 20:30 Uhr"
   day_of_week: "Samstag"
   location:
     video: zoom
